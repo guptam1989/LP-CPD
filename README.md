@@ -65,6 +65,11 @@ $env:OPENBLAS_NUM_THREADS = "1"; $env:OMP_NUM_THREADS = "1"; $env:MKL_NUM_THREAD
 
 Checks of the implementation: `test_equivalence.py`, `test_v2.py`, `test_baselines.py`.
 
+## Licence
+
+The code in this repository is released under the MIT License (see `LICENSE`). The licence does not cover the
+SWCPD authors' code or the datasets, which keep their own terms.
+
 ## Citation
 
 If you use this code, please cite the paper (reference to be added on publication) and the SWCPD paper it extends.
