@@ -1,0 +1,68 @@
+﻿== threshold rule: conf0.05
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   ae          4 |   21/21         14.0        22.0    15.62 | w20-rec|conf0.05 (19/21)
+   bocpd       8 |   17/21         59.0       280.5     1.17 | w40-lam100|conf0.05 (21/21)
+   icm         6 |   21/21         38.0        84.6     5.47 | w40-kde|conf0.05 (19/21)
+   lp          8 |   21/21         35.0        50.0     8.59 | w40-sw-a0.05 (20/21)
+   lp-rf       8 |   21/21         35.0        50.0     8.59 | w40-sw-a0.05 (20/21)
+   mewma       4 |   21/21         17.0        43.9     8.59 | w20-lam0.1|conf0.05 (20/21)
+   mmd         4 |   20/21         17.5        64.4     8.59 | w20-N1|conf0.05 (20/21)
+   newma       4 |   21/21         12.0        45.9     8.59 | w20-lf0.2|conf0.05 (21/21)
+   pca         6 |   21/21         14.0        50.7     5.47 | w20-T2|conf0.05 (20/21)
+== threshold rule: conf0.1
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   ae          4 |   21/21         13.0        20.9    17.97 | w20-rec|conf0.1 (19/21)
+   bocpd       8 |   21/21         42.0       107.3     6.64 | w20-lam250|conf0.1 (19/21)
+   icm         6 |   21/21         19.0        35.9     7.42 | w20-const|conf0.1 (21/21)
+   lp         10 |   21/21         36.0        39.0    14.84 | w40-sw-a0.1 (20/21)
+   lp-rf      10 |   21/21         36.0        39.0    14.84 | w40-sw-a0.1 (20/21)
+   mewma       4 |   21/21         12.0        28.9    16.41 | w20-lam0.1|conf0.1 (20/21)
+   mmd         4 |   21/21         14.0        21.8    13.28 | w20-N3|conf0.1 (20/21)
+   newma       4 |   21/21          7.0        16.0    10.94 | w20-lf0.2|conf0.1 (21/21)
+   pca         6 |   21/21         15.0        29.0    15.23 | w20-T2|conf0.1 (20/21)
+== threshold rule: conf0.2
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   ae          4 |   21/21         21.0        24.6    15.62 | w40-lat|conf0.2 (15/21)
+   bocpd       8 |   21/21         27.0        53.3     9.77 | w40-lam50|conf0.2 (19/21)
+   icm         6 |   21/21         14.0        41.2     9.77 | w20-const|conf0.2 (21/21)
+   lp         10 |   21/21         19.0        28.0     8.98 | w20-sw-a0.2 (21/21)
+   lp-rf      10 |   21/21         19.0        27.6    13.67 | w20-sw-a0.2 (21/21)
+   mewma       4 |   21/21         13.0        14.3    28.12 | w20-lam0.1|conf0.2 (21/21)
+   mmd         4 |   21/21         18.0        43.9    20.70 | w20-N1|conf0.2 (20/21)
+   newma       4 |   21/21          8.0        58.5    13.28 | w20-lf0.2|conf0.2 (20/21)
+   pca         6 |   21/21         12.0        27.0    21.09 | w20-T2|conf0.2 (20/21)
+== threshold rule: arl0.01
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   icm         6 |   21/21         18.0        35.0     7.42 | w20-const|arl0.01 (21/21)
+== threshold rule: arl0.05
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   icm         6 |   21/21         28.0        43.7     8.98 | w40-kde|arl0.05 (20/21)
+== threshold rule: arl0.1
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   icm         6 |   21/21         23.0        39.5    10.16 | w20-kde|arl0.1 (20/21)
+== threshold rule: arl0.2
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   icm         6 |   21/21         21.0        38.0    15.62 | w20-kde|arl0.2 (20/21)
+== threshold rule: classic
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   bocpd       8 |   21/21         41.0        77.8    16.02 | w20-lam250|classic (19/21)
+   pca         6 |   21/21          9.0         9.6    42.58 | w20-SPE|classic (21/21)
+== threshold rule: q0.99
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   ae          4 |   21/21         14.0        22.1    16.80 | w20-rec|q0.99 (19/21)
+   icm         6 |   21/21         38.0        52.2     5.47 | w40-kde|q0.99 (20/21)
+   mewma       4 |   21/21         20.0        43.0    14.06 | w20-lam0.3|q0.99 (19/21)
+   mmd         4 |   20/21         20.0        64.2    10.16 | w20-N1|q0.99 (20/21)
+   newma       4 |   21/21         12.0        45.3     9.38 | w20-lf0.2|q0.99 (21/21)
+   pca         6 |   21/21         15.0        30.0    12.11 | w20-T2|q0.99 (20/21)
+== threshold rule: q0.999
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   ae          4 |   21/21          9.0        16.5    14.45 | w20-rec|q0.999 (21/21)
+   icm         6 |   21/21         38.0        52.1     5.47 | w40-kde|q0.999 (20/21)
+   mewma       4 |   21/21         15.0        33.4     7.03 | w20-lam0.3|q0.999 (20/21)
+   mmd         4 |   21/21         13.0        26.5     7.42 | w20-N1|q0.999 (21/21)
+   newma       4 |   21/21         13.0        46.1     7.42 | w20-lf0.2|q0.999 (21/21)
+   pca         6 |   21/21         14.0        32.8     5.08 | w20-T2|q0.999 (21/21)
+== threshold rule: swcpd-internal
+   family   #cfg | detected median delay mean capped  FA/1000 | most frequent pick
+   swcpd      10 |   21/21          4.0         8.4    89.84 | w20-q0.3 (21/21)

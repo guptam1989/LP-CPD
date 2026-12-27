@@ -1,0 +1,46 @@
+== hasc: 250 series, 15 selection groups; nested selection by F1
+family      type     #cfg |     F1    COV     FP | most frequent pick
+lp          online     56 |  0.580  0.626   0.92 | ('sw+dep|a0.05|w|loc', 12)
+swcpd       online     14 |  0.547  0.558   0.79 | ('q0.01|raw', 14)
+newma       online     24 |  0.551  0.609   1.30 | ('w500-lf0.008|conf0.05|loc', 11)
+mmd         online     24 |  0.588  0.696   3.06 | ('w500-N1|conf0.2|loc', 13)
+pca         online     42 |  0.489  0.450   0.27 | ('w500-SPE|conf0.01|loc', 12)
+mewma       online     24 |  0.489  0.445   0.28 | ('w500-lam0.3|conf0.01|loc', 14)
+bocpd       online     60 |  0.482  0.443   0.04 | ('w500-lam50|conf0.01|own', 12)
+icm         online     60 |  0.506  0.524   0.57 | ('w500-mix|conf0.05|loc', 9)
+ae          online     24 |  0.531  0.612   2.94 | ('w500-lat|conf0.2|loc', 12)
+kcp-rbf     offline    13 |  0.646  0.752   2.68 | ('c10', 15)
+kcp-linear  offline    13 |  0.594  0.711   2.43 | ('c21.5', 15)
+-- LP-CPD vs each family: mean difference, LP better/worse, Wilcoxon p (Holm over all rows)
+   swcpd       f1   diff  +0.033  better/worse  79/ 75  p=0.0052  Holm=0.041
+   swcpd       cov  diff  +0.068  better/worse 124/ 47  p=1.3e-09  Holm=2.3e-08
+   swcpd       fp   diff  +0.136  better/worse  38/ 89  p=0.0068  Holm=0.048
+   newma       f1   diff  +0.029  better/worse 104/ 74  p=0.0081  Holm=0.048
+   newma       cov  diff  +0.017  better/worse 117/ 74  p=0.036  Holm=0.18
+   newma       fp   diff  -0.372  better/worse  72/ 64  p=0.74  Holm=1
+   mmd         f1   diff  -0.008  better/worse  96/ 90  p=0.52  Holm=1
+   mmd         cov  diff  -0.070  better/worse  74/138  p=3.7e-07  Holm=4.4e-06
+   mmd         fp   diff  -2.136  better/worse 144/ 19  p=9.1e-23  Holm=2.7e-21
+   pca         f1   diff  +0.091  better/worse  98/ 60  p=5.9e-09  Holm=8.8e-08
+   pca         cov  diff  +0.176  better/worse 143/ 19  p=3.9e-20  Holm=1e-18
+   pca         fp   diff  +0.652  better/worse   8/102  p=2.1e-15  Holm=4.6e-14
+   mewma       f1   diff  +0.091  better/worse 100/ 59  p=5.3e-09  Holm=8.5e-08
+   mewma       cov  diff  +0.181  better/worse 145/ 17  p=2.7e-20  Holm=7.4e-19
+   mewma       fp   diff  +0.648  better/worse   2/103  p=7e-17  Holm=1.6e-15
+   bocpd       f1   diff  +0.098  better/worse 107/ 59  p=3.8e-10  Holm=6.9e-09
+   bocpd       cov  diff  +0.183  better/worse 149/ 20  p=9.7e-21  Holm=2.7e-19
+   bocpd       fp   diff  +0.880  better/worse   9/107  p=1.9e-18  Holm=4.6e-17
+   icm         f1   diff  +0.073  better/worse 105/ 58  p=3.1e-08  Holm=4.3e-07
+   icm         cov  diff  +0.102  better/worse 134/ 48  p=7e-11  Holm=1.3e-09
+   icm         fp   diff  +0.356  better/worse  37/ 80  p=3.8e-06  Holm=4.2e-05
+   ae          f1   diff  +0.049  better/worse 119/ 77  p=9.6e-05  Holm=0.00087
+   ae          cov  diff  +0.014  better/worse 104/109  p=0.58  Holm=1
+   ae          fp   diff  -2.016  better/worse 128/ 42  p=1.1e-14  Holm=2.2e-13
+   kcp-rbf     f1   diff  -0.066  better/worse  71/135  p=6.1e-06  Holm=6.1e-05
+   kcp-rbf     cov  diff  -0.126  better/worse  66/160  p=1.7e-11  Holm=3.3e-10
+   kcp-rbf     fp   diff  -1.756  better/worse 137/ 18  p=3.7e-22  Holm=1.1e-20
+   kcp-linear  f1   diff  -0.015  better/worse  90/108  p=0.17  Holm=0.67
+   kcp-linear  cov  diff  -0.085  better/worse  76/147  p=8e-08  Holm=1e-06
+   kcp-linear  fp   diff  -1.504  better/worse 130/ 23  p=3.8e-19  Holm=9.4e-18
+-- Friedman over 250 series, 9 online families: chi2=63.4, p=1e-10; Nemenyi CD(0.05)=0.76
+   average F1 rank: mmd 4.33, lp 4.49, swcpd 4.74, newma 4.90, ae 5.04, pca 5.30, mewma 5.31, icm 5.41, bocpd 5.47

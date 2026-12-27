@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.npz
+results/_cache_*
+results/err_*
+results/log_*
+paper/

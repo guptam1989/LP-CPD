@@ -1,0 +1,26 @@
+[
+{
+"fold": "skab_other_1",
+"w": 20,
+"steps": 800,
+"val_loss": 0.4314110279083252
+},
+{
+"fold": "skab_other_1",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5997500419616699
+},
+{
+"fold": "skab_other_10",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5453726649284363
+},
+{
+"fold": "skab_other_10",
+"w": 40,
+"steps": 1300,
+"val_loss": 0.45996731519699097
+}
+]

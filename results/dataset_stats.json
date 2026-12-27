@@ -1,0 +1,63 @@
+{
+ "har": {
+  "n": 30,
+  "d": 561,
+  "subjects": 30,
+  "len_min": 281,
+  "len_max": 409,
+  "len_median": 342.5,
+  "len_total": 10299,
+  "cps_total": 370,
+  "cps_min": 11,
+  "cps_max": 16,
+  "seg_median": 26.0
+ },
+ "hasc": {
+  "n": 250,
+  "d": 6,
+  "subjects": 15,
+  "len_min": 340,
+  "len_max": 41465,
+  "len_median": 4985.5,
+  "len_total": 1929951,
+  "cps_total": 785,
+  "cps_min": 0,
+  "cps_max": 14,
+  "seg_median": 1289.0
+ },
+ "skab": {
+  "n": 33,
+  "d": 8,
+  "subjects": 33,
+  "len_min": 345,
+  "len_max": 927,
+  "len_median": 741.0,
+  "len_total": 23421,
+  "cps_total": 125,
+  "cps_min": 2,
+  "cps_max": 4,
+  "seg_median": 169.5,
+  "cal_len": 400
+ },
+ "skab_all": 34,
+ "skabfree": {
+  "len": 9405,
+  "d": 8,
+  "test_len": 9005
+ },
+ "tep": {
+  "n": 22,
+  "d": 52,
+  "subjects": 22,
+  "len_min": 960,
+  "len_max": 960,
+  "len_median": 960.0,
+  "len_total": 21120,
+  "cps_total": 21,
+  "cps_min": 0,
+  "cps_max": 1,
+  "seg_median": 800.0,
+  "cal_len": 500,
+  "onset": 160
+ }
+}

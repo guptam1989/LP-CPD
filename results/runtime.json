@@ -1,0 +1,139 @@
+{
+ "meta": {
+  "cpu": "Intel64 Family 6 Model 198 Stepping 2, GenuineIntel",
+  "python": "3.12.16",
+  "numpy": "2.5.5",
+  "T": 3000,
+  "T_online": 600
+ },
+ "rows": [
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.3165848333325509
+  },
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 0.13271969138023781
+  },
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+dep",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.5578011666754416
+  },
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+dep",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 0.49005810130887884
+  },
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale+dep",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.5707115000041085
+  },
+  {
+   "dataset": "har",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale+dep",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 0.4957281113719573
+  },
+  {
+   "dataset": "har",
+   "method": "SWCPD",
+   "channels": "L=5000",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 6.7094458389245775
+  },
+  {
+   "dataset": "har",
+   "method": "SWCPD",
+   "channels": "L=5000",
+   "mode": "online",
+   "device": "GPU",
+   "ms": 7.8704178187909815
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.5566393333356245
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 0.6624045181910179
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw+dep",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.8415049999894109
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw+dep",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 1.2336488604565004
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale+dep",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 0.8625584999996742
+  },
+  {
+   "dataset": "hasc",
+   "method": "LP-CPD",
+   "channels": "sw+mean+scale+dep",
+   "mode": "batch",
+   "device": "CPU",
+   "ms": 1.2426228708502312
+  },
+  {
+   "dataset": "hasc",
+   "method": "SWCPD",
+   "channels": "L=500",
+   "mode": "online",
+   "device": "CPU",
+   "ms": 13.78726896000153
+  },
+  {
+   "dataset": "hasc",
+   "method": "SWCPD",
+   "channels": "L=500",
+   "mode": "online",
+   "device": "GPU",
+   "ms": 15.238909320000676
+  }
+ ]
+}

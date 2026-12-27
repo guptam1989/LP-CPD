@@ -1,0 +1,398 @@
+[
+{
+"fold": "skab_other_1",
+"w": 20,
+"steps": 800,
+"val_loss": 0.4314110279083252
+},
+{
+"fold": "skab_other_1",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5997500419616699
+},
+{
+"fold": "skab_other_10",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5453726649284363
+},
+{
+"fold": "skab_other_10",
+"w": 40,
+"steps": 1300,
+"val_loss": 0.45996731519699097
+},
+{
+"fold": "skab_other_11",
+"w": 20,
+"steps": 800,
+"val_loss": 0.46331852674484253
+},
+{
+"fold": "skab_other_11",
+"w": 40,
+"steps": 1400,
+"val_loss": 0.4870932102203369
+},
+{
+"fold": "skab_other_12",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5468955039978027
+},
+{
+"fold": "skab_other_12",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5194233059883118
+},
+{
+"fold": "skab_other_13",
+"w": 20,
+"steps": 900,
+"val_loss": 0.345956027507782
+},
+{
+"fold": "skab_other_13",
+"w": 40,
+"steps": 1100,
+"val_loss": 0.390379935503006
+},
+{
+"fold": "skab_other_14",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5964784026145935
+},
+{
+"fold": "skab_other_14",
+"w": 40,
+"steps": 1100,
+"val_loss": 0.5310234427452087
+},
+{
+"fold": "skab_other_3",
+"w": 20,
+"steps": 800,
+"val_loss": 0.6221100687980652
+},
+{
+"fold": "skab_other_3",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.586711585521698
+},
+{
+"fold": "skab_other_4",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5142846703529358
+},
+{
+"fold": "skab_other_4",
+"w": 40,
+"steps": 900,
+"val_loss": 0.5665534138679504
+},
+{
+"fold": "skab_other_5",
+"w": 20,
+"steps": 800,
+"val_loss": 0.507955014705658
+},
+{
+"fold": "skab_other_5",
+"w": 40,
+"steps": 1300,
+"val_loss": 0.4948608875274658
+},
+{
+"fold": "skab_other_6",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5956466197967529
+},
+{
+"fold": "skab_other_6",
+"w": 40,
+"steps": 1200,
+"val_loss": 0.5138726234436035
+},
+{
+"fold": "skab_other_7",
+"w": 20,
+"steps": 800,
+"val_loss": 0.6056742072105408
+},
+{
+"fold": "skab_other_7",
+"w": 40,
+"steps": 900,
+"val_loss": 0.58488929271698
+},
+{
+"fold": "skab_other_8",
+"w": 20,
+"steps": 700,
+"val_loss": 0.6186603307723999
+},
+{
+"fold": "skab_other_8",
+"w": 40,
+"steps": 900,
+"val_loss": 0.568446934223175
+},
+{
+"fold": "skab_other_9",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5576202869415283
+},
+{
+"fold": "skab_other_9",
+"w": 40,
+"steps": 1300,
+"val_loss": 0.5386601090431213
+},
+{
+"fold": "skab_valve1_0",
+"w": 20,
+"steps": 800,
+"val_loss": 0.49475207924842834
+},
+{
+"fold": "skab_valve1_0",
+"w": 40,
+"steps": 1200,
+"val_loss": 0.5368741750717163
+},
+{
+"fold": "skab_valve1_1",
+"w": 20,
+"steps": 800,
+"val_loss": 0.6009097099304199
+},
+{
+"fold": "skab_valve1_1",
+"w": 40,
+"steps": 1100,
+"val_loss": 0.5322051048278809
+},
+{
+"fold": "skab_valve1_10",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5786836743354797
+},
+{
+"fold": "skab_valve1_10",
+"w": 40,
+"steps": 1400,
+"val_loss": 0.4285829961299896
+},
+{
+"fold": "skab_valve1_11",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5676328539848328
+},
+{
+"fold": "skab_valve1_11",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.47051146626472473
+},
+{
+"fold": "skab_valve1_12",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5449720621109009
+},
+{
+"fold": "skab_valve1_12",
+"w": 40,
+"steps": 1100,
+"val_loss": 0.45064595341682434
+},
+{
+"fold": "skab_valve1_13",
+"w": 20,
+"steps": 800,
+"val_loss": 0.4893927574157715
+},
+{
+"fold": "skab_valve1_13",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.47990426421165466
+},
+{
+"fold": "skab_valve1_14",
+"w": 20,
+"steps": 800,
+"val_loss": 0.4828796684741974
+},
+{
+"fold": "skab_valve1_14",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.4485856592655182
+},
+{
+"fold": "skab_valve1_15",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5941348075866699
+},
+{
+"fold": "skab_valve1_15",
+"w": 40,
+"steps": 800,
+"val_loss": 0.6648119688034058
+},
+{
+"fold": "skab_valve1_2",
+"w": 20,
+"steps": 700,
+"val_loss": 0.6435022354125977
+},
+{
+"fold": "skab_valve1_2",
+"w": 40,
+"steps": 800,
+"val_loss": 0.6225070357322693
+},
+{
+"fold": "skab_valve1_3",
+"w": 20,
+"steps": 900,
+"val_loss": 0.5148210525512695
+},
+{
+"fold": "skab_valve1_3",
+"w": 40,
+"steps": 800,
+"val_loss": 0.541501522064209
+},
+{
+"fold": "skab_valve1_4",
+"w": 20,
+"steps": 800,
+"val_loss": 0.6229652166366577
+},
+{
+"fold": "skab_valve1_4",
+"w": 40,
+"steps": 900,
+"val_loss": 0.5835305452346802
+},
+{
+"fold": "skab_valve1_5",
+"w": 20,
+"steps": 800,
+"val_loss": 0.6169553399085999
+},
+{
+"fold": "skab_valve1_5",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5622830986976624
+},
+{
+"fold": "skab_valve1_6",
+"w": 20,
+"steps": 700,
+"val_loss": 0.49793896079063416
+},
+{
+"fold": "skab_valve1_6",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.6301451921463013
+},
+{
+"fold": "skab_valve1_7",
+"w": 20,
+"steps": 700,
+"val_loss": 0.5135072469711304
+},
+{
+"fold": "skab_valve1_7",
+"w": 40,
+"steps": 800,
+"val_loss": 0.5855460166931152
+},
+{
+"fold": "skab_valve1_8",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5087774395942688
+},
+{
+"fold": "skab_valve1_8",
+"w": 40,
+"steps": 1100,
+"val_loss": 0.5681771039962769
+},
+{
+"fold": "skab_valve1_9",
+"w": 20,
+"steps": 800,
+"val_loss": 0.4600202143192291
+},
+{
+"fold": "skab_valve1_9",
+"w": 40,
+"steps": 800,
+"val_loss": 0.6455250382423401
+},
+{
+"fold": "skab_valve2_0",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5318157076835632
+},
+{
+"fold": "skab_valve2_0",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5107003450393677
+},
+{
+"fold": "skab_valve2_1",
+"w": 20,
+"steps": 900,
+"val_loss": 0.42447346448898315
+},
+{
+"fold": "skab_valve2_1",
+"w": 40,
+"steps": 1600,
+"val_loss": 0.3143061399459839
+},
+{
+"fold": "skab_valve2_2",
+"w": 20,
+"steps": 800,
+"val_loss": 0.5295047163963318
+},
+{
+"fold": "skab_valve2_2",
+"w": 40,
+"steps": 2100,
+"val_loss": 0.33448100090026855
+},
+{
+"fold": "skab_valve2_3",
+"w": 20,
+"steps": 800,
+"val_loss": 0.523490309715271
+},
+{
+"fold": "skab_valve2_3",
+"w": 40,
+"steps": 1000,
+"val_loss": 0.5127879977226257
+}
+]
